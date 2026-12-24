@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 410" width="560" height="410">
+  <defs>
+    <linearGradient id="aiG" x1="0" y1="0" x2="100%" y2="100%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#A855F7"/></linearGradient>
+    <radialGradient id="sk" cx="38%" cy="32%" r="68%"><stop offset="0%" stop-color="#F1BC96"/><stop offset="100%" stop-color="#BE7C52"/></radialGradient>
+    <radialGradient id="hr" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#4A3A32"/><stop offset="100%" stop-color="#140F0D"/></radialGradient>
+    <linearGradient id="hd" x1="15%" y1="0%" x2="88%" y2="100%"><stop offset="0%" stop-color="#393D66"/><stop offset="100%" stop-color="#161830"/></linearGradient>
+    <radialGradient id="ch" cx="34%" cy="26%" r="72%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="70%" stop-color="#EEF2F8"/><stop offset="100%" stop-color="#B8C4DC"/></radialGradient>
+    <linearGradient id="vs" x1="0" y1="0" x2="0" y2="100%"><stop offset="0%" stop-color="#1B254B"/><stop offset="100%" stop-color="#070B1C"/></linearGradient>
+    <linearGradient id="cp" x1="0" y1="0" x2="100%" y2="100%"><stop offset="0%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient>
+  </defs>
+  <ellipse cx="280" cy="368" rx="220" ry="26" fill="#4C1D95" opacity="0.14"/>
+  <!-- Abkarino Left -->
+  <g transform="translate(172, 232) scale(0.66)">
+    <path d="M -92 52 Q -156 12 -184 -62" fill="none" stroke="#1E293B" stroke-width="46" stroke-linecap="round"/>
+    <path d="M -92 52 Q -156 12 -184 -62" fill="none" stroke="#EEF2F8" stroke-width="36" stroke-linecap="round"/>
+    <circle cx="-186" cy="-66" r="20" fill="#F8FAFC" stroke="#1E293B" stroke-width="4.5"/>
+    <path d="M 92 52 Q 154 78 176 124" fill="none" stroke="#1E293B" stroke-width="46" stroke-linecap="round"/>
+    <path d="M 92 52 Q 154 78 176 124" fill="none" stroke="#EEF2F8" stroke-width="36" stroke-linecap="round"/>
+    <rect x="-70" y="138" width="54" height="58" rx="22" fill="#EEF2F8" stroke="#1E293B" stroke-width="4.5"/>
+    <rect x="16" y="138" width="54" height="58" rx="22" fill="#EEF2F8" stroke="#1E293B" stroke-width="4.5"/>
+    <path d="M -92 32 C -92 4 -60 -6 0 -6 C 60 -6 92 4 92 32 L 82 152 C 78 178 44 190 0 190 C -44 190 -78 178 -82 152 Z" fill="url(#ch)" stroke="#1E293B" stroke-width="5"/>
+    <rect x="-44" y="40" width="88" height="84" rx="20" fill="url(#vs)" stroke="#94A3B8" stroke-width="4"/>
+    <text x="0" y="99" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="48" fill="url(#aiG)">AI</text>
+    <g transform="translate(0, -106)">
+      <rect x="-136" y="-32" width="30" height="64" rx="15" fill="#E4EAF5" stroke="#1E293B" stroke-width="4.5"/>
+      <rect x="106" y="-32" width="30" height="64" rx="15" fill="#E4EAF5" stroke="#1E293B" stroke-width="4.5"/>
+      <rect x="-124" y="-98" width="248" height="194" rx="82" fill="url(#ch)" stroke="#1E293B" stroke-width="5"/>
+      <rect x="-96" y="-66" width="192" height="132" rx="54" fill="url(#vs)" stroke="#94A3B8" stroke-width="4.5"/>
+      <path d="M -62 -4 C -56 -32 -32 -32 -26 -4" fill="none" stroke="#38BDF8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 26 -4 C 32 -32 56 -32 62 -4" fill="none" stroke="#38BDF8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M -22 24 Q 0 42 22 24" fill="none" stroke="#38BDF8" stroke-width="9.5" stroke-linecap="round"/>
+      <g transform="translate(0, -94)">
+        <path d="M -80 14 C -78 -20 -50 -38 0 -38 C 50 -38 78 -20 80 14 C 42 -2 -42 -2 -80 14 Z" fill="#5B21B6" stroke="#2E1065" stroke-width="4.5"/>
+        <polygon points="0,-82 140,-34 0,8 -140,-34" fill="url(#cp)" stroke="#2E1065" stroke-width="5"/>
+        <ellipse cx="0" cy="-36" rx="10" ry="6" fill="#FACC15" stroke="#2E1065" stroke-width="3"/>
+        <path d="M 4 -35 Q 66 -36 112 -32 L 116 38" fill="none" stroke="#FACC15" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M 108 40 L 124 40 L 130 84 L 102 84 Z" fill="#FACC15" stroke="#92400E" stroke-width="3.5"/>
+      </g>
+    </g>
+  </g>
+  <!-- Tiha Right -->
+  <g transform="translate(382, 232) scale(0.64)">
+    <path d="M -98 8 Q -156 54 -178 108" fill="none" stroke="#0F1124" stroke-width="54" stroke-linecap="round"/>
+    <path d="M -98 8 Q -156 54 -178 108" fill="none" stroke="#26294A" stroke-width="44" stroke-linecap="round"/>
+    <path d="M 98 8 Q 162 28 190 -44" fill="none" stroke="#0F1124" stroke-width="54" stroke-linecap="round"/>
+    <path d="M 98 8 Q 162 28 190 -44" fill="none" stroke="#26294A" stroke-width="44" stroke-linecap="round"/>
+    <g transform="translate(194, -52) rotate(14)">
+      <rect x="-22" y="-12" width="44" height="40" rx="15" fill="url(#sk)" stroke="#18122B" stroke-width="4"/>
+      <rect x="-6" y="-44" width="16" height="38" rx="8" fill="url(#sk)" stroke="#18122B" stroke-width="4"/>
+    </g>
+    <path d="M -112 10 C -118 -30 -84 -52 0 -52 C 84 -52 118 -30 112 10 L 102 186 C 102 198 78 204 0 204 C -78 204 -102 198 -102 186 Z" fill="url(#hd)" stroke="#0F1124" stroke-width="5"/>
+    <g transform="translate(56, 48)">
+      <text x="0" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="35" fill="url(#aiG)">AI</text>
+      <text x="0" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13.5" fill="#E2E8F0">AI Academy</text>
+    </g>
+    <path d="M -78 -46 C -54 2 -20 22 0 22 C 20 22 54 2 78 -46 C 46 -30 20 -22 0 -22 C -20 -22 -46 -30 -78 -46 Z" fill="#31355C" stroke="#0F1124" stroke-width="4.5"/>
+    <rect x="-30" y="-90" width="60" height="58" rx="20" fill="#CE8E64" stroke="#18122B" stroke-width="4.5"/>
+    <g transform="translate(0, -162)">
+      <path d="M -98 -44 C -114 -92 -80 -146 -10 -148 C 66 -150 116 -104 98 -38 L 84 10 L -84 10 Z" fill="url(#hr)" stroke="#120E0D" stroke-width="5"/>
+      <path d="M -86 -56 C -86 -112 86 -112 86 -56 L 86 22 C 86 84 44 114 0 114 C -44 114 -86 84 -86 22 Z" fill="url(#sk)" stroke="#18122B" stroke-width="5"/>
+      <path d="M -86 10 C -84 32 -70 42 -48 46 C -30 49 -18 42 0 42 C 18 42 30 49 48 46 C 70 42 84 32 86 10 L 86 26 C 84 88 46 118 0 118 C -46 118 -84 88 -86 26 Z" fill="#241C19" stroke="#120E0D" stroke-width="4.5"/>
+      <path d="M -30 57 Q 0 53 30 57 C 28 80 14 84 0 84 C -14 84 -28 80 -30 57 Z" fill="#FFFDF8" stroke="#18122B" stroke-width="3.5"/>
+      <g transform="translate(-43, -2)"><ellipse rx="14" ry="15" fill="#FFFDF8" stroke="#18122B" stroke-width="3"/><circle cy="1" r="8" fill="#4A2C1D"/><circle cx="3" cy="-3" r="3" fill="#FFF"/></g>
+      <g transform="translate(43, -2)"><ellipse rx="14" ry="15" fill="#FFFDF8" stroke="#18122B" stroke-width="3"/><circle cy="1" r="8" fill="#4A2C1D"/><circle cx="3" cy="-3" r="3" fill="#FFF"/></g>
+      <rect x="-76" y="-22" width="64" height="42" rx="13" fill="#FFFFFF" fill-opacity="0.16" stroke="#18181B" stroke-width="7"/>
+      <rect x="12" y="-22" width="64" height="42" rx="13" fill="#FFFFFF" fill-opacity="0.16" stroke="#18181B" stroke-width="7"/>
+      <path d="M -12 -3 Q 0 -10 12 -3" fill="none" stroke="#18181B" stroke-width="7"/>
+      <path d="M -92 -42 C -104 -78 -78 -118 -46 -124 C -34 -144 8 -148 34 -132 C 66 -136 96 -108 98 -74 C 104 -54 94 -34 84 -36 C 74 -58 52 -66 26 -64 C 0 -62 -28 -68 -54 -62 C -72 -58 -82 -44 -92 -42 Z" fill="url(#hr)" stroke="#120E0D" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
