@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#211746" />
+  <meta name="description" content="قالب موحّد لصفحات دروس AI Academy: هدف، شرح، تطبيق، سؤال للفهم، وخلاصة." />
+  <title>درس AI Academy</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lesson-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="AI Academy الرئيسية"><span class="brand-mark">AI</span><span>AI <b>Academy</b></span></a>
+    <nav class="nav track-nav" aria-label="القائمة الرئيسية"><a href="index.html#tracks">المسارات</a><a href="index.html#library">المكتبة</a><a class="nav-cta" href="https://www.youtube.com/@AIacademy-egypt" target="_blank" rel="noopener noreferrer">قناتنا على يوتيوب ↗</a></nav>
+  </header>
+  <main id="lesson-content" aria-live="polite">
+    <section class="track-hero lesson-hero">
+      <a class="back-link" id="track-back" href="index.html#tracks">← المسارات</a>
+      <span class="kicker" id="lesson-track-label">مسار AI Academy</span>
+      <h1><span class="lesson-number" id="lesson-number">01</span> <em id="lesson-title">جاري تحميل الدرس</em></h1>
+      <p id="lesson-summary"></p>
+      <div class="track-principle"><b>هدف التعلّم</b><span id="lesson-objective"></span></div>
+    </section>
+    <section class="section lesson-template" aria-label="قالب الدرس">
+      <div class="lesson-block"><span class="lesson-step">01</span><div><span class="kicker">شرح ومثال</span><h2>الفكرة الأساسية</h2><p id="lesson-example"></p></div></div>
+      <div class="lesson-block"><span class="lesson-step">02</span><div><span class="kicker">تطبيق موجّه</span><h2>جرّب بنفسك</h2><p id="lesson-practice"></p></div></div>
+      <div class="lesson-block question-block"><span class="lesson-step">03</span><div><span class="kicker">سؤال يقيس الفهم</span><h2>فكّر قبل ما تكمل</h2><p id="lesson-check"></p></div></div>
+      <div class="lesson-block safety-block"><span class="lesson-step">04</span><div><span class="kicker">خلاصة وتنبيه</span><h2>خلي الاستخدام مسؤول</h2><p id="lesson-safety"></p></div></div>
+      <p class="lesson-status" id="lesson-status">قالب الدرس جاهز؛ تفاصيل المحتوى والمواد المرئية تضاف بعد تجهيزها ومراجعتها.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">AI</span><span>AI <b>Academy</b></span></a><span>تعلّم الذكاء الاصطناعي بالمصري، خطوة بخطوة.</span><a href="https://www.youtube.com/@AIacademy-egypt" target="_blank" rel="noopener noreferrer">YouTube ↗</a></footer>
+  <script src="track-page.js"></script>
+  <script src="lesson-template.js"></script>
+</body>
+</html>
