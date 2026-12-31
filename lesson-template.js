@@ -4,12 +4,22 @@ const lessonNumber = Number(params.get('lesson'));
 const lesson = window.trackContent?.[lessonTrack]?.lessons?.[lessonNumber - 1];
 const trackNames = { students: 'مسار الطلبة', teachers: 'مسار المدرسين' };
 const businessVideos = [
-  'https://youtu.be/_fIs9G0PbsI', 'https://youtu.be/zFxRCR2DTg8', 'https://youtu.be/vIotjVKQeBQ',
-  'https://youtu.be/N9QKhsYy8FI', 'https://youtu.be/y2ZHxQlrX8M', 'https://youtu.be/3-F5pvU3Pbs'
+  'https://youtu.be/_fIs9G0PbsI',
+  'https://youtu.be/zFxRCR2DTg8',
+  'https://youtu.be/vIotjVKQeBQ',
+  'https://youtu.be/N9QKhsYy8FI',
+  'https://youtu.be/y2ZHxQlrX8M',
+  'https://youtu.be/3-F5pvU3Pbs',
+  'https://youtu.be/qdRfDyuD_3k'
 ];
 const businessAudio = [
-  'lesson-01-ai-basics.mp3', 'lesson-02-customer-replies.mp3', 'lesson-03-selling-post.mp3',
-  'lesson-04-product-photo.mp3', 'lesson-05-product-description.mp3', 'lesson-06-content-calendar.mp3'
+  'lesson-01-ai-basics.mp3',
+  'lesson-02-customer-replies.mp3',
+  'lesson-03-selling-post.mp3',
+  'lesson-04-product-photo.mp3',
+  'lesson-05-product-description.mp3',
+  'lesson-06-content-calendar.mp3',
+  null
 ];
 
 if (!lesson || !Number.isInteger(lessonNumber) || lessonNumber < 1) {
@@ -31,13 +41,26 @@ if (!lesson || !Number.isInteger(lessonNumber) || lessonNumber < 1) {
   document.querySelector('#track-back').href = lessonTrack === 'business' ? 'index.html#courses' : `tracks/${lessonTrack}.html`;
   document.querySelector('#track-back').textContent = `← ${trackLabel}`;
   document.title = `${lesson.title} | ${trackLabel} | AI Academy`;
+
   if (lessonTrack === 'business') {
-    const audio = document.querySelector('#lesson-audio');
+    const audioBox = document.querySelector('#lesson-audio');
     const player = document.querySelector('#lesson-audio-player');
-    document.querySelector('#lesson-audio-source').src = `audio/${businessAudio[lessonNumber - 1]}`;
-    document.querySelector('#lesson-video-link').href = businessVideos[lessonNumber - 1];
-    player.load();
-    audio.hidden = false;
-    document.querySelector('#lesson-status').textContent = 'الصوت والفيديو مرتبطان بالدرس نفسه.';
+    const audioFile = businessAudio[lessonNumber - 1];
+    const videoUrl = businessVideos[lessonNumber - 1];
+    if (videoUrl) {
+      document.querySelector('#lesson-video-link').href = videoUrl;
+      audioBox.hidden = false;
+    }
+    if (audioFile) {
+      document.querySelector('#lesson-audio-source').src = `audio/${audioFile}`;
+      player.hidden = false;
+      player.load();
+      document.querySelector('#lesson-status').textContent = 'الصوت والفيديو مرتبطان بالدرس نفسه.';
+    } else {
+      player.hidden = true;
+      const kicker = audioBox.querySelector('.kicker');
+      if (kicker) kicker.textContent = 'فيديو الدرس على يوتيوب';
+      document.querySelector('#lesson-status').textContent = 'فيديو الدرس متاح الآن على يوتيوب.';
+    }
   }
 }
